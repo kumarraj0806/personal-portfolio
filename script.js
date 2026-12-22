@@ -8,7 +8,11 @@ const menuToggle = document.getElementById("menuToggle");
 const menuIcon = menuToggle.querySelector("i");
 const sidebarOverlay = document.getElementById("sidebarOverlay");
 
+let previousFocus = null;
+
 function openSidebar() {
+    previousFocus = document.activeElement;
+
     navLinks.classList.add("open");
     sidebarOverlay.classList.add("active");
 
@@ -17,9 +21,17 @@ function openSidebar() {
     menuToggle.setAttribute("aria-label", "Close navigation");
 
     document.body.classList.add("sidebar-open");
+
+    const firstLink = navLinks.querySelector(".nav-link");
+
+    if (firstLink) {
+        firstLink.focus();
+    }
 }
 
 function closeSidebar() {
+    const wasOpen = navLinks.classList.contains("open");
+
     navLinks.classList.remove("open");
     sidebarOverlay.classList.remove("active");
 
@@ -28,6 +40,10 @@ function closeSidebar() {
     menuToggle.setAttribute("aria-label", "Open navigation");
 
     document.body.classList.remove("sidebar-open");
+
+    if (wasOpen && window.innerWidth <= 750) {
+        menuToggle.focus();
+    }
 }
 
 function showPage(pageName, updateHistory = true) {
@@ -40,16 +56,23 @@ function showPage(pageName, updateHistory = true) {
 
     pages.forEach(page => {
         page.classList.remove("active-page");
+        page.setAttribute("aria-hidden", "true");
     });
 
     selectedPage.classList.add("active-page");
+    selectedPage.setAttribute("aria-hidden", "false");
 
     document.querySelectorAll(".nav-link").forEach(button => {
 
-        button.classList.toggle(
-            "active",
-            button.dataset.page === pageName
-        );
+        const isActive = button.dataset.page === pageName;
+
+        button.classList.toggle("active", isActive);
+
+        if (isActive) {
+            button.setAttribute("aria-current", "page");
+        } else {
+            button.removeAttribute("aria-current");
+        }
 
     });
 
@@ -61,9 +84,13 @@ function showPage(pageName, updateHistory = true) {
 
     window.scrollTo({
         top: 0,
-        behavior: "instant"
+        behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches
+            ? "instant"
+            : "smooth"
     });
 
+    selectedPage.setAttribute("tabindex", "-1");
+    selectedPage.focus({ preventScroll: true });
 }
 
 
@@ -72,9 +99,7 @@ function showPage(pageName, updateHistory = true) {
 navigationButtons.forEach(button => {
 
     button.addEventListener("click", () => {
-
         showPage(button.dataset.page);
-
     });
 
 });
@@ -94,13 +119,19 @@ menuToggle.addEventListener("click", () => {
 
 sidebarOverlay.addEventListener("click", closeSidebar);
 
+
+// KEYBOARD ACCESSIBILITY
+
 document.addEventListener("keydown", event => {
 
-    if (event.key === "Escape") {
+    if (event.key === "Escape" && navLinks.classList.contains("open")) {
         closeSidebar();
     }
 
 });
+
+
+// WINDOW RESIZE
 
 window.addEventListener("resize", () => {
 
@@ -113,19 +144,19 @@ window.addEventListener("resize", () => {
 
 // INITIAL PAGE
 
+pages.forEach(page => {
+    page.setAttribute("aria-hidden", "true");
+});
+
 const initialPage = window.location.hash.substring(1);
 
 if (
     initialPage &&
     document.getElementById(initialPage)?.classList.contains("page")
 ) {
-
     showPage(initialPage, false);
-
 } else {
-
     showPage("home", false);
-
 }
 
 
@@ -155,73 +186,81 @@ let wordIndex = 0;
 let charIndex = 0;
 let deleting = false;
 
-function typeEffect() {
+if (typingText) {
 
-    const currentWord = words[wordIndex];
+    typingText.setAttribute("aria-live", "off");
 
-    if (deleting) {
-        charIndex--;
-    } else {
-        charIndex++;
+    function typeEffect() {
+
+        const currentWord = words[wordIndex];
+
+        if (deleting) {
+            charIndex--;
+        } else {
+            charIndex++;
+        }
+
+        typingText.textContent = currentWord.substring(0, charIndex);
+
+        let speed = deleting ? 50 : 100;
+
+        if (!deleting && charIndex === currentWord.length) {
+
+            deleting = true;
+            speed = 1500;
+
+        } else if (deleting && charIndex === 0) {
+
+            deleting = false;
+            wordIndex = (wordIndex + 1) % words.length;
+            speed = 500;
+
+        }
+
+        setTimeout(typeEffect, speed);
+
     }
 
-    typingText.textContent = currentWord.substring(0, charIndex);
-
-    let speed = deleting ? 50 : 100;
-
-    if (!deleting && charIndex === currentWord.length) {
-
-        deleting = true;
-        speed = 1500;
-
-    } else if (deleting && charIndex === 0) {
-
-        deleting = false;
-        wordIndex = (wordIndex + 1) % words.length;
-        speed = 500;
-
-    }
-
-    setTimeout(typeEffect, speed);
+    typeEffect();
 
 }
-
-typeEffect();
 
 
 // CONTACT FORM
 
 const contactForm = document.getElementById("contactForm");
 
-contactForm.addEventListener("submit", event => {
+if (contactForm) {
 
-    event.preventDefault();
+    contactForm.addEventListener("submit", event => {
 
-    const name = document.getElementById("name").value.trim();
+        event.preventDefault();
 
-    const email = document.getElementById("email").value.trim();
+        const name = document.getElementById("name").value.trim();
+        const email = document.getElementById("email").value.trim();
+        const message = document.getElementById("message").value.trim();
 
-    const message = document.getElementById("message").value.trim();
+        if (!name || !email || !message) {
 
-    if (!name || !email || !message) {
+            alert("Please fill in all fields.");
 
-        alert("Please fill in all fields.");
+            return;
 
-        return;
+        }
 
-    }
+        const subject = encodeURIComponent(
+            "Portfolio Contact from " + name
+        );
 
-    const subject = encodeURIComponent(
-        "Portfolio Contact from " + name
-    );
+        const body = encodeURIComponent(
+            "Name: " + name +
+            "\nEmail: " + email +
+            "\nMessage: " + message
+        );
 
-    const body = encodeURIComponent(
-        "Name: " + name +
-        "\nEmail: " + email +
-        "\nMessage: " + message
-    );
+        window.location.href =
+            "mailto:kraj7371249@gmail.com?subject=" + subject + "&body=" + body;
 
-    window.location.href =
-        "mailto:kraj7371249@gmail.com?subject=" + subject + "&body=" + body;
+    });
 
-});
+}
