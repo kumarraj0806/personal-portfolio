@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Kumar Raj - AI & ML Student, Aspiring AI Engineer and Software Developer">
+    <title>Kumar Raj | Personal Portfolio</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="header">
+    <nav class="navbar">
+
+        <button class="logo" data-page="home">
+            Personal <span>Portfolio.</span>
+        </button>
+
+        <ul class="nav-links" id="navLinks">
+            <li><button class="nav-link active" data-page="home">Home</button></li>
+            <li><button class="nav-link" data-page="about">About</button></li>
+            <li><button class="nav-link" data-page="education">Education</button></li>
+            <li><button class="nav-link" data-page="skills">Skills</button></li>
+            <li><button class="nav-link" data-page="projects">Projects</button></li>
+            <li><button class="nav-link" data-page="contact">Contact</button></li>
+        </ul>
+
+        <button class="nav-button" data-page="contact">
+            Let's Talk <i class="fa-solid fa-arrow-up-right-from-square"></i>
+        </button>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+
+    </nav>
+</header>
+
+<div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+<main>
+
+<section class="page hero active-page" id="home">
+
+    <div class="hero-content">
+
+        <div class="availability">
+            <span class="status-dot"></span>
+            Open to Opportunities
+        </div>
+
+        <p class="intro">HELLO, I'M</p>
+
+        <h1>Kumar <span>Raj.</span></h1>
+
+        <h2>I'm an <span id="typing-text"></span></h2>
+
+        <p class="hero-description">
+            A Computer Science student specializing in Artificial
+            Intelligence and Machine Learning, passionate about
+            developing innovative applications and solving
+            real-world problems through technology.
+        </p>
+
+        <div class="hero-buttons">
+            <button class="primary-btn" data-page="projects">
+                Explore My Work
+                <i class="fa-solid fa-arrow-right"></i>
+            </button>
+
+            <button class="secondary-btn" data-page="contact">
+                Contact Me
+            </button>
+        </div>
+
+        <div class="social-links">
+            <a href="https://github.com/kumarraj0806" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                <i class="fa-brands fa-github"></i>
+            </a>
+
+            <a href="https://www.linkedin.com/in/kumarraj0806/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                <i class="fa-brands fa-linkedin"></i>
+            </a>
+
+            <a href="mailto:kraj7371249@gmail.com" aria-label="Email">
+                <i class="fa-solid fa-envelope"></i>
+            </a>
+        </div>
+
+    </div>
+
+    <div class="hero-image">
+        <div class="image-glow"></div>
+
+        <div class="image-circle">
+            <img src="my_passport.jpg" alt="Kumar Raj">
+        </div>
+
+        <div class="floating-card card-one">
+            <i class="fa-solid fa-brain"></i>
+            AI & ML
+        </div>
+
+        <div class="floating-card card-two">
+            <i class="fa-solid fa-code"></i>
+            Developer
+        </div>
+    </div>
+
+</section>
+
+<section class="page content-page" id="about">
+
+    <div class="section-heading">
+        <span class="section-label">GET TO KNOW ME</span>
+        <h2>About <span>Me</span></h2>
+        <p>A little introduction about who I am and what I do.</p>
+    </div>
+
+    <div class="about-container">
+
+        <div class="about-card glass-card">
+            <div class="about-icon">
+                <i class="fa-solid fa-user-astronaut"></i>
+            </div>
+
+            <h3>Who Am I?</h3>
+
+            <p>
+                I'm Kumar Raj, a B.Tech Computer Science student
+                specializing in Artificial Intelligence and Machine
+                Learning at JNTUH University College of Engineering,
+                Hyderabad.
+            </p>
+
+            <p>
+                I'm interested in software development, artificial
+                intelligence, machine learning and solving
+                real-world problems through technology.
+            </p>
+
+            <p>
+                I enjoy exploring new technologies, developing
+                practical projects and continuously improving
+                my technical skills.
+            </p>
+        </div>
+
+        <div class="about-stats">
+
+            <div class="stat-card glass-card">
+                <i class="fa-solid fa-graduation-cap"></i>
+                <h3>AI & ML</h3>
+                <p>Specialization</p>
+            </div>
+
+            <div class="stat-card glass-card">
+                <i class="fa-solid fa-code"></i>
+                <h3>Developer</h3>
+                <p>Problem Solver</p>
+            </div>
+
+            <div class="stat-card glass-card">
+                <i class="fa-solid fa-lightbulb"></i>
+                <h3>Creative</h3>
+                <p>Continuous Learner</p>
+            </div>
+
+            <div class="stat-card glass-card">
+                <i class="fa-solid fa-rocket"></i>
+                <h3>Innovative</h3>
+                <p>Project Builder</p>
+            </div>
+
+        </div>
+    </div>
+
+</section>
+
+<section class="page content-page" id="education">
+
+    <div class="section-heading">
+        <span class="section-label">MY ACADEMIC JOURNEY</span>
+        <h2>My <span>Education</span></h2>
+        <p>My educational background and academic journey.</p>
+    </div>
+
+    <div class="education-container">
+
+        <div class="education-card glass-card">
+            <div class="education-icon">
+                <i class="fa-solid fa-university"></i>
+            </div>
+
+            <div class="education-details">
+                <span class="education-tag">UNDERGRADUATE</span>
+                <h3>B.Tech – Computer Science</h3>
+                <h4>Artificial Intelligence & Machine Learning</h4>
+                <p>JNTUH University College of Engineering, Hyderabad</p>
+
+                <div class="education-meta">
+                    <span>2024 – 2028</span>
+                    <span>CGPA: 7.5/10</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="education-card glass-card">
+            <div class="education-icon">
+                <i class="fa-solid fa-school"></i>
+            </div>
+
+            <div class="education-details">
+                <span class="education-tag">INTERMEDIATE</span>
+                <h3>Intermediate Education</h3>
+                <h4>Narayana Junior College</h4>
+                <p>CBSE</p>
+
+                <div class="education-meta">
+                    <span>80%</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="education-card glass-card">
+            <div class="education-icon">
+                <i class="fa-solid fa-book-open"></i>
+            </div>
+
+            <div class="education-details">
+                <span class="education-tag">SCHOOLING</span>
+                <h3>Secondary Education</h3>
+                <h4>Narayana High School</h4>
+                <p>CBSE</p>
+
+                <div class="education-meta">
+                    <span>461/500</span>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="page content-page" id="skills">
+
+    <div class="section-heading">
+        <span class="section-label">WHAT I KNOW</span>
+        <h2>Technical <span>Skills</span></h2>
+        <p>Technologies and tools I use to build solutions.</p>
+    </div>
+
+    <div class="skills-grid">
+
+        <div class="skill-card glass-card">
+            <i class="fa-solid fa-code"></i>
+            <h3>Programming Languages</h3>
+            <div class="skill-tags">
+                <span>C</span>
+                <span>Python</span>
+                <span>Java</span>
+                <span>JavaScript</span>
+            </div>
+        </div>
+
+        <div class="skill-card glass-card">
+            <i class="fa-solid fa-globe"></i>
+            <h3>Web Development</h3>
+            <div class="skill-tags">
+                <span>HTML5</span>
+                <span>CSS3</span>
+                <span>JavaScript</span>
+            </div>
+        </div>
+
+        <div class="skill-card glass-card">
+            <i class="fa-solid fa-brain"></i>
+            <h3>AI & Machine Learning</h3>
+            <div class="skill-tags">
+                <span>Machine Learning</span>
+                <span>Artificial Intelligence</span>
+            </div>
+        </div>
+
+        <div class="skill-card glass-card">
+            <i class="fa-solid fa-database"></i>
+            <h3>Database & Tools</h3>
+            <div class="skill-tags">
+                <span>MySQL</span>
+                <span>Git</span>
+                <span>GitHub</span>
+            </div>
+        </div>
+
+        <div class="skill-card glass-card">
+            <i class="fa-solid fa-mobile-screen"></i>
+            <h3>App Development</h3>
+            <div class="skill-tags">
+                <span>Flutter</span>
+            </div>
+        </div>
+
+        <div class="skill-card glass-card">
+            <i class="fa-solid fa-laptop-code"></i>
+            <h3>Computer Science</h3>
+            <div class="skill-tags">
+                <span>Data Structures</span>
+                <span>DSA</span>
+                <span>Problem Solving</span>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="page content-page" id="projects">
+
+    <div class="section-heading">
+        <span class="section-label">SELECTED WORK</span>
+        <h2>Academic <span>Projects</span></h2>
+        <p>
+            Exploring technology and solving real-world problems
+            through academic projects and practical implementation.
+        </p>
+    </div>
+
+    <div class="projects-grid">
+
+        <article class="project-card glass-card">
+            <div class="project-top">
+                <div class="project-icon">
+                    <i class="fa-solid fa-image"></i>
+                </div>
+                <span class="project-number">01</span>
+            </div>
+
+            <span class="project-category">MACHINE LEARNING</span>
+
+            <h3>Fake Image Detection System</h3>
+
+            <p>
+                Worked on a machine-learning-based system to analyze
+                digital images and classify them as real or manipulated,
+                with a confidence indication for the prediction.
+            </p>
+
+            <div class="project-divider"></div>
+
+            <div class="project-tech">
+                <span>Machine Learning</span>
+                <span>Image Processing</span>
+                <span>Python</span>
+            </div>
+
+            <div class="project-footer">
+                <span>Academic Project</span>
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            </div>
+        </article>
+
+        <article class="project-card glass-card">
+            <div class="project-top">
+                <div class="project-icon">
+                    <i class="fa-solid fa-shield-halved"></i>
+                </div>
+                <span class="project-number">02</span>
+            </div>
+
+            <span class="project-category">AI / ML · SURVEILLANCE</span>
+
+            <h3>Smart Border Surveillance System</h3>
+
+            <p>
+                Worked on a smart surveillance project focused on
+                monitoring border areas and identifying suspicious
+                activities. The project concept explored AI/ML,
+                computer vision, IoT sensors, drones, thermal cameras
+                and real-time communication.
+            </p>
+
+            <div class="project-divider"></div>
+
+            <div class="project-tech">
+                <span>AI / ML</span>
+                <span>Computer Vision</span>
+                <span>IoT</span>
+                <span>Drones</span>
+                <span>Thermal Cameras</span>
+            </div>
+
+            <div class="project-footer">
+                <span>Internal College SIH</span>
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            </div>
+        </article>
+
+        <article class="project-card glass-card">
+            <div class="project-top">
+                <div class="project-icon">
+                    <i class="fa-solid fa-database"></i>
+                </div>
+                <span class="project-number">03</span>
+            </div>
+
+            <span class="project-category">DATA STRUCTURES</span>
+
+            <h3>Student Record Management Using Singly Linked List</h3>
+
+            <p>
+                Implemented student record operations using data
+                structures and a singly linked list, including
+                adding, searching, deleting and displaying
+                student details.
+            </p>
+
+            <div class="project-divider"></div>
+
+            <div class="project-tech">
+                <span>C</span>
+                <span>Data Structures</span>
+                <span>Singly Linked List</span>
+            </div>
+
+            <div class="project-footer">
+                <span>Academic Project</span>
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            </div>
+        </article>
+
+    </div>
+
+</section>
+
+<section class="page content-page" id="contact">
+
+    <div class="section-heading">
+        <span class="section-label">LET'S CONNECT</span>
+        <h2>Get In <span>Touch</span></h2>
+        <p>
+            Have an opportunity or an interesting project?
+            Let's connect.
+        </p>
+    </div>
+
+    <div class="contact-container">
+
+        <div class="contact-info glass-card">
+            <h3>Let's work together!</h3>
+
+            <p>
+                I'm always interested in learning, collaborating
+                and exploring new opportunities.
+            </p>
+
+            <div class="contact-item">
+                <i class="fa-solid fa-envelope"></i>
+                <div>
+                    <h4>Email</h4>
+                    <p>kraj7371249@gmail.com</p>
+                </div>
+            </div>
+
+            <div class="contact-item">
+                <i class="fa-brands fa-github"></i>
+                <div>
+                    <h4>GitHub</h4>
+                    <p>github.com/kumarraj0806</p>
+                </div>
+            </div>
+
+            <div class="contact-item">
+                <i class="fa-solid fa-location-dot"></i>
+                <div>
+                    <h4>Location</h4>
+                    <p>Hyderabad, India</p>
+                </div>
+            </div>
+        </div>
+
+        <form class="contact-form glass-card" id="contactForm">
+
+            <div class="input-group">
+                <label for="name">Your Name</label>
+                <input type="text" id="name" placeholder="Enter your name" required>
+            </div>
+
+            <div class="input-group">
+                <label for="email">Your Email</label>
+                <input type="email" id="email" placeholder="Enter your email" required>
+            </div>
+
+            <div class="input-group">
+                <label for="message">Your Message</label>
+                <textarea id="message" rows="5" placeholder="Write your message..." required></textarea>
+            </div>
+
+            <button type="submit" class="primary-btn">
+                Send Message
+                <i class="fa-solid fa-paper-plane"></i>
+            </button>
+
+        </form>
+
+    </div>
+
+</section>
+
+</main>
+
+<footer class="footer">
+    <button class="logo" data-page="home">
+        Kumar<span>Raj.</span>
+    </button>
+
+    <p>Designed & Built by Kumar Raj</p>
+    <p>© 2026 Kumar Raj. All Rights Reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
