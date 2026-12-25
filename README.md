@@ -1,43 +1,79 @@
+
 # Personal Portfolio Website
 
-Welcome to my personal portfolio!
+<div align="center">
 
-I'm Kumar Raj, a B.Tech Computer Science and Engineering student specializing in Artificial Intelligence and Machine Learning at JNTUH.
+### Taddi Kumar Raj
 
-## About the Project
+**Aspiring AI Engineer & Software Developer**
 
-This is my personal portfolio website, developed to showcase my educational background, technical skills, projects and professional profile.
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+
+</div>
+
+---
+
+## Overview
+
+A responsive personal portfolio website designed to showcase my technical skills, projects, educational background, and professional journey.
+
+This project reflects my interest in web development and creating clean, user-friendly digital experiences.
+
+## Project Objectives
+
+- Present my professional profile online.
+- Showcase my technical skills and projects.
+- Create a responsive and accessible website.
+- Improve my frontend development skills.
+- Provide a platform for professional networking.
 
 ## Technologies Used
 
-- HTML5
-- CSS3
-- JavaScript
+| Technology | Purpose |
+|---|---|
+| HTML5 | Website structure |
+| CSS3 | Styling and responsive design |
+| JavaScript | Interactive functionality |
+| Git & GitHub | Version control and repository management |
 
-## Features
+## Getting Started
 
-- Responsive design
-- Interactive navigation
-- Animated typing effect
-- Education section
-- Technical skills showcase
-- Projects section
-- Contact section
+Clone the repository:
 
-## Project Structure
-
-```text
-CODOMAX/
-│
-├── index.html
-├── style.css
-├── script.js
-├── my_passport.jpg
-└── README.md
+```bash
+git clone https://github.com/kumarraj0806/personal-portfolio.git
 ```
 
-## Developer
+Navigate to the project directory:
 
-**Kumar Raj**
+```bash
+cd personal-portfolio
+```
 
-GitHub: [kumarraj0806](https://github.com/kumarraj0806)
+Open the `index.html` file in your browser.
+
+## Future Enhancements
+
+- Add more completed projects.
+- Improve accessibility and performance.
+- Enhance user experience and responsiveness.
+- Keep professional information up to date.
+
+## Author
+
+**Taddi Kumar Raj**
+
+Computer Science and Engineering — AI & ML
+
+- [GitHub](https://github.com/kumarraj0806)
+- [LinkedIn](https://www.linkedin.com/in/kumarraj0806/)
+
+---
+
+<div align="center">
+
+**Designed to learn. Built to solve.**
+
+</div>
