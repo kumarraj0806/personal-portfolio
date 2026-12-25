@@ -1,15 +1,57 @@
+
 # Kumar Raj — Personal Portfolio
 
-This is the complete source of the redesigned portfolio.
+A modern, responsive personal portfolio showcasing my academic background, technical skills, projects, and professional journey in Artificial Intelligence, Machine Learning, and Software Development.
 
-## Preview locally
-1. Extract the ZIP file to a folder.
-2. Open index.html in your browser, or use Live Server in VS Code.
-3. Keep the assets folder beside index.html, style.css and script.js.
+## 🌐 Live Portfolio
 
-## Publish to GitHub Pages
-Copy the contents of the extracted folder into the publishing root of your personal-portfolio repository. Commit and push the changes to the configured publishing branch. The existing GitHub Pages deployment will update.
+[View My Portfolio](https://kumarraj0806.github.io/personal-portfolio/)
 
-The site is built with HTML, CSS and JavaScript and is ready to host as a static website. No npm installation or build step is required. Fonts and their licenses are included. The contact links use your supplied email, GitHub and LinkedIn details.
+## 👨‍💻 About Me
 
-The Copy email button works in secure browser contexts such as GitHub Pages.
+I am a B.Tech Computer Science and Engineering student specializing in Artificial Intelligence and Machine Learning at JNTUH, Hyderabad.
+
+I am passionate about exploring emerging technologies, developing practical applications, and solving real-world problems.
+
+## ✨ Features
+
+- Modern and professional user interface
+- Responsive desktop and mobile design
+- Animated sidebar navigation
+- Interactive project showcase
+- Technical skills and education sections
+- Professional contact and social media links
+
+## 🛠️ Technologies Used
+
+- HTML5
+- CSS3
+- JavaScript
+- Git and GitHub
+- GitHub Pages
+
+## 📂 Featured Projects
+
+- Fake Image Detection System
+- Smart Border Surveillance System
+- Student Record Management System
+
+## 🚀 Run Locally
+
+Clone the repository:
+
+```bash
+git clone https://github.com/kumarraj0806/personal-portfolio.git
+```
+
+Open `index.html` in your browser or use the Live Server extension in VS Code.
+
+## 📬 Connect With Me
+
+- [GitHub](https://github.com/kumarraj0806)
+- [LinkedIn](https://www.linkedin.com/in/kumarraj0806/)
+- Email: kraj7371249@gmail.com
+
+---
+
+Designed and maintained by **Kumar Raj**.
